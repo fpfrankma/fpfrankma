@@ -10,8 +10,9 @@ different model family. Lean 4 proofs are judged by an automated kernel check. A
 against its own baseline.
 
 **[Fractional coloring of four-cycle-free planar graphs](https://github.com/fpfrankma/fractional-coloring-planar-graphs)**:
-a result the system produced. It raises the best known lower bound on the fractional chromatic number of C4-free
-planar graphs from 16/5 to 33/10, with exact certificates and a reproducible finite check (preliminary release).
+a result the system produced. It shows that the supremum of the fractional chromatic number over C4-free planar
+graphs is at least 33/10, up from the 16/5 of Bielak's 1999 example, with exact certificates and a reproducible
+finite check (preliminary release: model-assisted review, literature check not yet complete).
 
 **[Preregistered game-AI study](https://github.com/fpfrankma/tcg-paper2-prereg)**: SHA-256 commitments to a study's
 design, published before its results. The underlying work is a deterministic simulator of the Pokémon Trading Card
