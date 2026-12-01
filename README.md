@@ -9,10 +9,7 @@ model budgets. Each claim is checked by blind derivation, adversarial audit and 
 different model family. Lean 4 proofs are judged by an automated kernel check. A scorecard benchmarks the lab
 against its own baseline.
 
-**[Fractional coloring of four-cycle-free planar graphs](https://github.com/fpfrankma/fractional-coloring-planar-graphs)**:
-a result the system produced. It shows that the supremum of the fractional chromatic number over C4-free planar
-graphs is at least 33/10, up from the 16/5 of Bielak's 1999 example, with exact certificates and a reproducible
-finite check (preliminary release: model-assisted review, literature check not yet complete).
+**[Fractional coloring of four-cycle-free planar graphs](https://github.com/fpfrankma/fractional-coloring-planar-graphs)**: A result produced through SpiderLab, including Lean 4 proofs of exact fractional chromatic numbers for a recursive family at every depth, approaching 33/10. Includes reproducible computational certificates, formal proofs and documented verification limitations. Research priority remains open.
 
 **[Preregistered game-AI study](https://github.com/fpfrankma/tcg-paper2-prereg)**: SHA-256 commitments to a study's
 design, published before its results. The underlying work is a deterministic simulator of the Pokémon Trading Card
