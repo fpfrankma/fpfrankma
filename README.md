@@ -1,42 +1,68 @@
-### Frank Martin · AI research and data engineering
+### Frank Martin
 
-I build systems that let AI agents do research a person can trust, and the data pipelines that research stands on:
-persistent Claude and GPT agents, independent cross-model verification, formal proofs where they're possible,
-point-in-time data with recorded provenance, and measurements of the whole loop.
+**Research Engineering · AI Systems · Applied Mathematics**
 
-#### AI research systems
+Software engineer with six years of professional development experience, an M.S. in Computer Science and a B.S. in
+Mathematics.
 
-**[Spider Lab](https://github.com/fpfrankma/SpiderLab)**: the orchestration layer. Agents work as persistent research
-sessions over a git-backed registry of questions, claims and evidence. A crash-safe work queue paces them to their
-model budgets. Each claim is checked by blind derivation, adversarial audit and computational reproduction on a
-different model family. Lean 4 proofs are judged by an automated kernel check. A scorecard benchmarks the lab
-against its own baseline.
+I build computational research systems and reliable data infrastructure, with an emphasis on reproducibility,
+statistical rigor and verification. My work spans persistent AI agents, formal mathematics, game theory,
+quantitative research and point-in-time data engineering.
 
-**[Fractional coloring of four-cycle-free planar graphs](https://github.com/fpfrankma/fractional-coloring-planar-graphs)**: A result produced through SpiderLab, including Lean 4 proofs of exact fractional chromatic numbers for a recursive family at every depth, approaching 33/10. Includes reproducible computational certificates, formal proofs and documented verification limitations. Research priority remains open.
+#### AI Systems & Computational Research
 
-**[When More Worlds Make PIMC More Exploitable](https://github.com/fpfrankma/pimc-search-pathology)**: a paper with its
-code and archived observations. Four studies on Kuhn poker, Leduc poker and Liar's Dice test what selection bias does
-and does not explain about perfect-information Monte Carlo search. A Rust harness with no external dependencies
-reproduces them.
+**[SpiderLab](https://github.com/fpfrankma/SpiderLab)**  
+Autonomous research orchestration with persistent Claude and GPT agents, a Git-backed registry of claims and evidence,
+crash-safe work queues and model-budget-aware scheduling. Structured verification through blind derivation,
+adversarial review, cross-model auditing and computational reproduction. Lean 4 kernel verification for formalized
+mathematical claims and a scorecard measuring research performance against baseline.
 
-**[Preregistered game-AI study](https://github.com/fpfrankma/tcg-paper2-prereg)**: SHA-256 commitments to a study's
-design, published before its results, on a deterministic simulator of the Pokémon Trading Card Game
-([tcgresearchproject.org](https://tcgresearchproject.org)). Every result is indexed, with how it was checked, in
-[research-notes](https://github.com/fpfrankma/research-notes).
+**[Fractional Coloring of Four-Cycle-Free Planar Graphs](https://github.com/fpfrankma/fractional-coloring-planar-graphs)**  
+Mathematical research conducted through SpiderLab, including Lean 4 proofs of exact fractional chromatic numbers for a
+recursive family at every depth, approaching 33/10. Includes computational certificates, formal proofs and documented
+verification limitations. Novelty relative to prior literature remains under investigation.
 
-#### Data engineering
+**[When More Worlds Make PIMC More Exploitable](https://github.com/fpfrankma/pimc-search-pathology)**  
+Computational research paper investigating selection bias and exploitability in perfect-information Monte Carlo
+search. Four studies across Kuhn poker, Leduc poker and Liar's Dice, with archived observations and a dependency-free
+Rust reproduction harness.
 
-**[GE500](https://github.com/fpfrankma/GE500)**: a market-data platform for the Grand Exchange, Old School RuneScape's
-player-driven market. An hourly, self-healing collector has fed PostgreSQL since September 2026, with provenance on
-every row. A point-in-time engine builds a 500-item traded-value index and 13 sector indices back to 2019, tests
-enforce no look-ahead, and a Next.js site reads only published read models. Over 2019–2026, supplies rose 71.3%
-while equipment rose 3.7%.
+**[TCG Research Project](https://tcgresearchproject.org)**  
+Computational game-AI research using a deterministic Pokémon Trading Card Game simulator. Study designs are committed
+through [SHA-256 hashes](https://github.com/fpfrankma/tcg-paper2-prereg) before results are produced, with documented
+verification procedures and research outcomes indexed in [research-notes](https://github.com/fpfrankma/research-notes).
 
-**[market-lab](https://github.com/fpfrankma/market-lab)**: a point-in-time SEC EDGAR event store, 1.9 million Form 4
-insider filings, where research code can only read what was knowable at the time. Event studies run under written
-preregistrations, and the ledger keeps every failed trial.
+#### Data Engineering & Quantitative Research
 
-**[Dohyo Data](https://github.com/fpfrankma/dohyo-data-public)**: an open, source-cited dataset of sumo results:
-331 tournaments and 10,479 bouts, each tied to the document it comes from (CC BY 4.0).
+**[GE500](https://github.com/fpfrankma/GE500)**  
+An end-to-end market intelligence platform for the Old School RuneScape economy.
 
-M.S. Computer Science · B.S. Mathematics · Python, Rust, TypeScript, PostgreSQL, Lean 4, PyTorch
+- Hourly, idempotent and self-healing PostgreSQL ingestion with row-level provenance.
+- A point-in-time 500-item traded-value-weighted index and 13 sector indices, with reconstructed history extending to
+  2019.
+- Temporal integrity tests, source-distribution-shift handling and deterministic analytics.
+- Next.js publishing layer consuming precomputed analytical read models.
+
+**[Market Lab](https://github.com/fpfrankma/market-lab)**  
+A quantitative research platform built around point-in-time SEC EDGAR data, processing approximately 1.9 million
+insider filings and 3.5 million non-derivative transactions.
+
+- Temporal data interfaces designed to prevent look-ahead bias.
+- Event studies, factor regression, Newey–West inference and transaction cost modeling.
+- Historical security identity resolution and delisting-bias controls.
+- Written preregistrations, placebo experiments, holdout budgets and a permanent ledger of negative results.
+
+**[Dohyo Data](https://github.com/fpfrankma/dohyo-data-public)**  
+An open, source-cited dataset of competitive sumo results containing 331 tournaments and 10,479 bouts, with documented
+source provenance. Released under CC BY 4.0.
+
+#### Technical Focus
+
+**AI & Research:** Agent orchestration, experimental design, game theory, statistical inference, formal verification  
+**Engineering:** Distributed systems, data pipelines, fault tolerance, reproducible computation  
+**Languages & Tools:** Python, Rust, TypeScript, PostgreSQL, Lean 4, PyTorch
+
+#### Education
+
+- M.S. Computer Science
+- B.S. Mathematics
