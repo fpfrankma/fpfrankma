@@ -1,68 +1,30 @@
-### Frank Martin
+# Frank Martin
 
-**Research Engineering · AI Systems · Applied Mathematics**
+**AI Systems Engineer · Research Engineering · Applied Mathematics**
 
-Software engineer with six years of professional development experience, an M.S. in Computer Science and a B.S. in
-Mathematics.
+I build AI systems and research tools that make it possible to trace an answer back to its evidence. My work spans financial data, autonomous agents, and machine-checked mathematics.
 
-I build computational research systems and reliable data infrastructure, with an emphasis on reproducibility,
-statistical rigor and verification. My work spans persistent AI agents, formal mathematics, game theory,
-quantitative research and point-in-time data engineering.
+I have six years of enterprise software engineering experience, an M.S. in Computer Science, and a B.S. in Mathematics.
 
-#### AI Systems & Computational Research
+## Featured work
 
 **[SpiderLab](https://github.com/fpfrankma/SpiderLab)**  
-Autonomous research orchestration with persistent Claude and GPT agents, a Git-backed registry of claims and evidence,
-crash-safe work queues and model-budget-aware scheduling. Structured verification through blind derivation,
-adversarial review, cross-model auditing and computational reproduction. Lean 4 kernel verification for formalized
-mathematical claims and a scorecard measuring research performance against baseline.
+A research platform that coordinates persistent Claude and GPT agents. It tracks claims and evidence in Git, resumes interrupted work, and routes findings to a different model family for independent review.
 
-**[Fractional Coloring of Four-Cycle-Free Planar Graphs](https://github.com/fpfrankma/fractional-coloring-planar-graphs)**  
-Mathematical research conducted through SpiderLab, including Lean 4 proofs of exact fractional chromatic numbers for a
-recursive family at every depth, approaching 33/10. Includes computational certificates, formal proofs and documented
-verification limitations. Novelty relative to prior literature remains under investigation.
-
-**[When More Worlds Make PIMC More Exploitable](https://github.com/fpfrankma/pimc-search-pathology)**  
-Computational research paper investigating selection bias and exploitability in perfect-information Monte Carlo
-search. Four studies across Kuhn poker, Leduc poker and Liar's Dice, with archived observations and a dependency-free
-Rust reproduction harness.
-
-**[TCG Research Project](https://tcgresearchproject.org)**  
-Computational game-AI research using a deterministic Pokémon Trading Card Game simulator. Study designs are committed
-through [SHA-256 hashes](https://github.com/fpfrankma/tcg-paper2-prereg) before results are produced, with documented
-verification procedures and research outcomes indexed in [research-notes](https://github.com/fpfrankma/research-notes).
-
-#### Data Engineering & Quantitative Research
-
-**[GE500](https://github.com/fpfrankma/GE500)**  
-An end-to-end market intelligence platform for the Old School RuneScape economy.
-
-- Hourly, idempotent and self-healing PostgreSQL ingestion with row-level provenance.
-- A point-in-time 500-item traded-value-weighted index and 13 sector indices, with reconstructed history extending to
-  2019.
-- Temporal integrity tests, source-distribution-shift handling and deterministic analytics.
-- Next.js publishing layer consuming precomputed analytical read models.
+**[Bank Assistant](https://github.com/fpfrankma/bank-assistant-public)**  
+A local AI assistant for questions about US banks. The model selects figures and sources. Code calculates the numbers and renders each figure in the answer. In [published regression tests](https://github.com/fpfrankma/bank-assistant-public#measured-results), the evaluator caught all 1,109 deliberately altered answers.
 
 **[Market Lab](https://github.com/fpfrankma/market-lab)**  
-A quantitative research platform built around point-in-time SEC EDGAR data, processing approximately 1.9 million
-insider filings and 3.5 million non-derivative transactions.
+A financial research platform covering 1.9 million SEC insider filings. It reconstructs what was knowable at each point in time so researchers can test trading hypotheses without looking ahead.
 
-- Temporal data interfaces designed to prevent look-ahead bias.
-- Event studies, factor regression, Newey–West inference and transaction cost modeling.
-- Historical security identity resolution and delisting-bias controls.
-- Written preregistrations, placebo experiments, holdout budgets and a permanent ledger of negative results.
+## Research
 
-**[Dohyo Data](https://github.com/fpfrankma/dohyo-data-public)**  
-An open, source-cited dataset of competitive sumo results containing 331 tournaments and 10,479 bouts, with documented
-source provenance. Released under CC BY 4.0.
+- **[Fractional Coloring](https://github.com/fpfrankma/fractional-coloring-planar-graphs)** — Lean 4 proofs of exact fractional chromatic numbers for a recursive family of graphs, with values approaching 33/10.
+- **[PIMC Search Pathology](https://github.com/fpfrankma/pimc-search-pathology)** — Four computational studies exploring why searching more possible game states can make a strategy easier to exploit in poker and Liar’s Dice.
 
-#### Technical Focus
+## Data platforms
 
-**AI & Research:** Agent orchestration, experimental design, game theory, statistical inference, formal verification  
-**Engineering:** Distributed systems, data pipelines, fault tolerance, reproducible computation  
-**Languages & Tools:** Python, Rust, TypeScript, PostgreSQL, Lean 4, PyTorch
+- **[Dohyo Data](https://github.com/fpfrankma/dohyo-data-public)** — An open archive of 10,479 sumo bouts across 331 tournaments, with source citations and documented gaps in coverage.
+- **[GE500](https://github.com/fpfrankma/GE500)** — An hourly market-data pipeline for Old School RuneScape with a 500-item index, 13 sector indices, and reconstructed history back to 2019.
 
-#### Education
-
-- M.S. Computer Science
-- B.S. Mathematics
+**Languages and tools** · Python · Rust · TypeScript · PostgreSQL · Lean 4 · PyTorch
