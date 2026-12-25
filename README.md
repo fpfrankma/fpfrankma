@@ -8,11 +8,11 @@ I have six years of enterprise software engineering experience, an M.S. in Compu
 
 ## Featured work
 
-**[SpiderLab](https://github.com/fpfrankma/SpiderLab)**  
-A research platform that coordinates persistent Claude and GPT agents. It tracks claims and evidence in Git, resumes interrupted work, and routes findings to a different model family for independent review.
-
 **[Bank Assistant](https://github.com/fpfrankma/bank-assistant-public)**  
 A local AI assistant for questions about US banks. The model selects figures and sources. Code calculates the numbers and renders each figure in the answer. In [published regression tests](https://github.com/fpfrankma/bank-assistant-public#measured-results), the evaluator caught all 1,286 deliberately altered answers.
+
+**[SpiderLab](https://github.com/fpfrankma/SpiderLab)**  
+A research platform that coordinates persistent Claude and GPT agents. It tracks claims and evidence in Git, resumes interrupted work, and routes findings to a different model family for independent review.
 
 **[Market Lab](https://github.com/fpfrankma/market-lab)**  
 A financial research platform covering 1.9 million SEC insider filings. It reconstructs what was knowable at each point in time so researchers can test trading hypotheses without looking ahead.
@@ -29,7 +29,7 @@ A financial research platform covering 1.9 million SEC insider filings. It recon
 
 ## Data platforms
 
-- **[Dohyo Data](https://github.com/fpfrankma/dohyo-data-public)** — An open archive of 10,395 sumo bouts across 337 tournaments, with source citations and documented gaps in coverage.
+- **[Dohyo Data](https://github.com/fpfrankma/dohyo-data-public)** — An open archive of 10,395 sumo bouts across 337 tournament records, with source citations and documented gaps in coverage.
 - **[GE500](https://github.com/fpfrankma/GE500)** — An hourly market-data pipeline for Old School RuneScape with a 500-item index, 13 sector indices, and reconstructed history back to 2019.
 
 ## Smaller experiments
