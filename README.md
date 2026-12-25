@@ -12,7 +12,7 @@ I have six years of enterprise software engineering experience, an M.S. in Compu
 A research platform that coordinates persistent Claude and GPT agents. It tracks claims and evidence in Git, resumes interrupted work, and routes findings to a different model family for independent review.
 
 **[Bank Assistant](https://github.com/fpfrankma/bank-assistant-public)**  
-A local AI assistant for questions about US banks. The model selects figures and sources. Code calculates the numbers and renders each figure in the answer. In [published regression tests](https://github.com/fpfrankma/bank-assistant-public#measured-results), the evaluator caught all 1,109 deliberately altered answers.
+A local AI assistant for questions about US banks. The model selects figures and sources. Code calculates the numbers and renders each figure in the answer. In [published regression tests](https://github.com/fpfrankma/bank-assistant-public#measured-results), the evaluator caught all 1,286 deliberately altered answers.
 
 **[Market Lab](https://github.com/fpfrankma/market-lab)**  
 A financial research platform covering 1.9 million SEC insider filings. It reconstructs what was knowable at each point in time so researchers can test trading hypotheses without looking ahead.
